@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Stylised soaring raptor silhouette, wings held in a shallow dihedral -->
+    <path
+        android:fillColor="#F2B233"
+        android:pathData="M54,40
+            C50,30 40,22 20,26
+            C34,32 42,38 47,45
+            L54,52
+            L61,45
+            C66,38 74,32 88,26
+            C68,22 58,30 54,40
+            Z" />
+    <path
+        android:fillColor="#F2B233"
+        android:pathData="M54,50
+            C51,50 48,53 48,58
+            L47,72
+            C47,76 44,80 40,82
+            L46,82
+            L54,76
+            L62,82
+            L68,82
+            C64,80 61,76 61,72
+            L60,58
+            C60,53 57,50 54,50
+            Z" />
+</vector>
